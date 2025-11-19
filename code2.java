@@ -36,7 +36,7 @@ public class ArrayExamples
 			}
 		}
 
-		return list;
+		return indexOfMin;
 	}
 
 
